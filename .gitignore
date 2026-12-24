@@ -2,4 +2,7 @@ node_modules
 session/
 session/*
 config.js
+config.json
+warns.json
+groupdata.json
 .env
